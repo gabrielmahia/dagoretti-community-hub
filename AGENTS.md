@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Alumni platform. Data: Google Sheets backend via Apps Script.
 
-**Live app:** https://dagoretticommunityhub.streamlit.app  
+**Live app:** https://dagoretti-high-school-community-app.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
